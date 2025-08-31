@@ -8,20 +8,21 @@ require_once ('WebinarSpeakerInterface.php');
 
 class Programer extends Employee implements ApplicationCreatorInterface, WebinarSpeakerInterface
 {
-    public $func, $webinars;
-
-    public function getApplicationCreatorProofs(): void
+    public function getApplicationCreatorProofs(): string
     {
-        $func = 'Разрабатывает программное обеспечение';
+        return 'Разрабатывает программное обеспечение';
     }
 
-    public function getSpeakerProofs(): void 
+    public function getSpeakerProofs(): string 
     {
-        $webinars = 'Проводит вебинары по языкам прогаммирования';
+        return 'Проводит вебинары по языкам прогаммирования';
     }
 
     public function getInfo(): void
     {
-        echo "{$name}, {$surname}, должность: {$job_title}, ставка: {$salary}. {$func}. {$webinars}.";
+        echo "Должность: {$this->job_title}, {$this->name} {$this->surname}, ставка: {$this->salary}.\n";
+        echo "{$this->getApplicationCreatorProofs()}.\n";
+        echo "{$this->getSpeakerProofs()}.\n";
+        echo "-----\n";
     }
 }

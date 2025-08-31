@@ -10,18 +10,21 @@ class Worker extends Employee implements LeadInterface, WebinarSpeakerInterface
 {
     public $func, $webinars;
 
-    public function LeadProofs(): void
+    public function LeadProofs(): string
     {
-        $func = 'Техническая поддержка клиентов';
+        return 'Техническая поддержка клиентов';
     }
 
-    public function getSpeakerProofs(): void 
+    public function getSpeakerProofs(): string 
     {
-        $webinars = 'Проводит вебинары по работе с программным обеспечением';
+        return 'Проводит вебинары по работе с программным обеспечением';
     }
 
     public function getInfo(): void
     {
-        echo "{$name}, {$surname}, должность: {$job_title}, ставка: {$salary}. {$func}. {$webinars}.";
+        echo "Должность: {$this->job_title}: {$this->name} {$this->surname}, ставка: {$this->salary}.\n";
+        echo "{$this->LeadProofs()}.\n";
+        echo "{$this->getSpeakerProofs()}.\n";
+        echo "-----\n";
     }
 }

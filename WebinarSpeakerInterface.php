@@ -3,5 +3,5 @@
 declare(strict_types=1);
 
 interface WebinarSpeakerInterface {
-    public function getSpeakerProofs(): void;
+    public function getSpeakerProofs(): string;
 }

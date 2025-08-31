@@ -10,18 +10,21 @@ class Tester extends Employee implements ApplicationCreatorInterface, WebinarSpe
 {
     public $func, $webinars;
 
-    public function getApplicationCreatorProofs(): void
+    public function getApplicationCreatorProofs(): string
     {
-        $func = 'Тестирует программное обеспечение';
+        return 'Тестирует программное обеспечение';
     }
 
-    public function getSpeakerProofs(): void 
+    public function getSpeakerProofs(): string 
     {
-        $webinars = 'Проводит вебинары по основным ошибкам в работе приложений';
+        return 'Проводит вебинары по основным ошибкам в работе приложений';
     }
 
     public function getInfo(): void
     {
-        echo "{$name}, {$surname}, должность: {$job_title}, ставка: {$salary}. {$func}. {$webinars}.";
+        echo "Должность: {$this->job_title}: {$this->name} {$this->surname}, ставка: {$this->salary}.\n";
+        echo "{$this->getApplicationCreatorProofs()}.\n";
+        echo "{$this->getSpeakerProofs()}.\n";
+        echo "-----\n";
     }
 }

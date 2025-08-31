@@ -10,18 +10,19 @@ class Manager extends Employee implements LeadInterface , WebinarSpeakerInterfac
 {
     public function LeadProofs(): string
     {
-        $func = 'Управляет продажами программного обеспечения';
-        return $func;
+        return 'Управляет продажами программного обеспечения';
     }
 
     public function getSpeakerProofs(): string 
     {
-        $webinars = 'Проводит вебинары по работе с клиентами';
-        return $webinars;
+        return 'Проводит вебинары по работе с клиентами';
     }
 
-    public function getInfo(): string
+    public function getInfo(): void
     {
-        echo "{$this->name}, {$this->surname}, должность: {$this->job_title}, ставка: {$this->salary}. {$func}. {$webinars}.";
+        echo "Должность: {$this->job_title}, {$this->name} {$this->surname}, ставка: {$this->salary}.\n";
+        echo "{$this->LeadProofs()}.\n";
+        echo "{$this->getSpeakerProofs()}.\n";
+        echo "-----"."\n";
     }
 }
