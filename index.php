@@ -9,7 +9,7 @@ require_once ('Tester.php');
 require_once ('Worker.php');
 
 $manager = new Manager('Иван', 'Иванов', 'менеджер', 1000);
-$programer = new Programer('Олег', 'Олегов', 'программист', 2000);
+$programer = new Programer('Олег', 'Олегов', 'програмист', 2000);
 $supervisor = new Supervisor('Сергей', 'Сергеев', 'директор', 10000);
 $tester = new Tester('Петр', 'Петров', 'тестировщик', 1000);
 $worker = new Worker('Андрей', 'Андреев', 'работник', 800);

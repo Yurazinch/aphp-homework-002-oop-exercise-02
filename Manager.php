@@ -23,6 +23,6 @@ class Manager extends Employee implements LeadInterface , WebinarSpeakerInterfac
         echo "Должность: {$this->job_title}, {$this->name} {$this->surname}, ставка: {$this->salary}.\n";
         echo "{$this->LeadProofs()}.\n";
         echo "{$this->getSpeakerProofs()}.\n";
-        echo "-----"."\n";
+        echo "-----\n";
     }
 }

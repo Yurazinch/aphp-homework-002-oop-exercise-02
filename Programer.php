@@ -15,7 +15,7 @@ class Programer extends Employee implements ApplicationCreatorInterface, Webinar
 
     public function getSpeakerProofs(): string 
     {
-        return 'Проводит вебинары по языкам прогаммирования';
+        return 'Проводит вебинары по языкам программирования';
     }
 
     public function getInfo(): void
